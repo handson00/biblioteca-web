@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Biblioteca - Categorias</title>
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <nav id="menu"></nav>
+  <main>
+    <h1>Categorias</h1>
+    <div id="mensagem"></div>
+
+    <div class="caixa so-admin">
+      <h2 id="titulo-form">Nova categoria</h2>
+      <form id="form">
+        <label for="nome">Nome</label>
+        <input type="text" id="nome" required>
+        <button type="submit">Salvar</button>
+        <button type="button" id="cancelar" class="cinza" style="display:none">Cancelar</button>
+      </form>
+    </div>
+
+    <div class="caixa">
+      <table>
+        <thead>
+          <tr><th>Nome</th><th class="so-admin">Ações</th></tr>
+        </thead>
+        <tbody id="lista"></tbody>
+      </table>
+    </div>
+  </main>
+  <script src="js/api.js"></script>
+  <script src="js/categorias.js"></script>
+</body>
+</html>

@@ -1,0 +1,73 @@
+* { box-sizing: border-box; }
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f2f4f7;
+  color: #222;
+}
+
+nav {
+  background: #1f3a5f;
+  color: white;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+nav a { color: white; text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+nav .espaco { flex: 1; }
+
+main {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 0 15px;
+}
+
+.caixa {
+  background: white;
+  padding: 16px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15);
+}
+
+.login {
+  max-width: 380px;
+  margin: 60px auto;
+}
+
+label { display: block; margin-top: 10px; font-weight: bold; }
+input, select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+}
+
+button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 4px;
+  background: #1f3a5f;
+  color: white;
+  cursor: pointer;
+  margin-top: 12px;
+}
+button:hover { background: #2d5083; }
+button.perigo { background: #b3261e; }
+button.cinza { background: #777; }
+td button { margin-top: 0; padding: 5px 9px; }
+
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 8px; border-bottom: 1px solid #ddd; }
+th { background: #e8ecf1; }
+
+#mensagem { margin-bottom: 15px; }
+.sucesso, .erro { padding: 10px; border-radius: 4px; }
+.sucesso { background: #d7f0dc; color: #1b5e20; }
+.erro { background: #fadbd8; color: #8a1c14; }
+
+.atrasado { color: #b3261e; font-weight: bold; }
