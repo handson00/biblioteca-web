@@ -17,7 +17,6 @@ Aluno: Handson Francisco Marques da Silva
 Gerar o middleware que lê o token JWT do cabeçalho `Authorization: Bearer <token>`, valida com `JWT_SECRET` e devolve 401 se faltar ou for inválido (`autenticar`), e a verificação de perfil que devolve 403 para quem não é admin (`soAdmin`).
 
 ## Prompt 2 — Leitura do projeto
-s
 - Ferramenta: Claude Code
 - Arquivo(s) afetado(s): nenhum (só leitura)
 
